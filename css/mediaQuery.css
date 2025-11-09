@@ -1,0 +1,72 @@
+/* ===  (≥376px) === */
+@media screen and (min-width: 376px) {
+  .page-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+  }
+
+  .page-body::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    background: url("../images/bg-desktop.svg") center/cover no-repeat;
+    transform: rotate(-20deg);
+    transform-origin: center;
+    z-index: -1;
+  }
+
+  .body-figure {
+    flex-grow: 4;
+  }
+  .page-body article {
+    flex-shrink: 3;
+    text-align: left;
+  }
+  .page-body article h2 {
+    align-self: flex-start;
+  }
+  .page-body article button {
+    align-self: flex-start;
+    padding: 0.75rem 3rem;
+  }
+
+  .social-media {
+    align-self: flex-end;
+  }
+  .social-media a {
+    border-radius: 50%;
+    border: 1px solid white;
+    padding: 1rem;
+    width: 2rem;
+    height: 2rem;
+  }
+  footer {
+    font-size: 1rem;
+  }
+}
+
+/* === Tablet (≥600px) === */
+@media screen and (min-width: 600px) {
+}
+
+/* === Large desktop (≥992px) === */
+@media screen and (min-width: 992px) {
+}
+
+.page-body::before {
+  animation: spin 60s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
